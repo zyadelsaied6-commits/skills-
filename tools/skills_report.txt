@@ -1,0 +1,26 @@
+{'ok': 5640, 'missing': 22, 'unverified': 0}
+repos cloned: 40/40
+
+
+MISSING: Leonxlnx/taste-skill:high-end-visual-design
+MISSING: Leonxlnx/taste-skill:industrial-brutalist-ui
+MISSING: ibelick/ui-skills:baseline-ui
+MISSING: heygen-com/hyperframes:product-launch-video
+MISSING: heygen-com/hyperframes:motion-graphics
+MISSING: heygen-com/hyperframes:pr-to-video
+MISSING: pbakaus/impeccable:polish
+MISSING: pbakaus/impeccable:critique
+MISSING: anthropics/skills:artifacts-builder
+MISSING: coreyhaines31/marketingskills:page-cro
+MISSING: coreyhaines31/marketingskills:social-content
+MISSING: coreyhaines31/marketingskills:email-sequence
+MISSING: coreyhaines31/marketingskills:analytics-tracking
+MISSING: coreyhaines31/marketingskills:pricing-strategy
+MISSING: coreyhaines31/marketingskills:launch-strategy
+MISSING: coreyhaines31/marketingskills:competitor-alternatives
+MISSING: coreyhaines31/marketingskills:referral-program
+MISSING: coreyhaines31/marketingskills:paid-ads
+MISSING: flutter/skills:flutter
+MISSING: gskinner/flutter_animate:flutter-animate
+MISSING: vercel-labs/agent-skills:next-best-practices
+MISSING: github/awesome-copilot:sap-cloud-integration
